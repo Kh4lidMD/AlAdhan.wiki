@@ -41,13 +41,13 @@ Example:
 some_adhan = calendar[2]
 
 print(some_adhan.readable_timing())
-# 2021/07/03 05:00
+# 2021/07/03 05:00 (PM)
 
 print(some_adhan.readable_timing(show_time=False))
 # 2021/07/03
 
 print(some_adhan.readable_timing(show_date=False))
-# 05:00
+# 05:00 (PM)
 
 print(some_adhan.readable_timing(_24h=True))
 # 2021/07/03 05:00
