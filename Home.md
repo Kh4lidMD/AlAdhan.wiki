@@ -1,0 +1,1 @@
+Welcome to the Al Adhan API documentation, start from the [Getting Started](https://github.com/Kh4lidMD/AlAdhan/wiki/Introduction) page or look at the table of contents at the right side.
