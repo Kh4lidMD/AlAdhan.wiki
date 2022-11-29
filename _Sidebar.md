@@ -1,4 +1,4 @@
-Table of contents:
+## Table of contents:
 
 - [Introduction](https://github.com/Kh4lidMD/AlAdhan/wiki/Introduction)
 - [Getting Started](https://github.com/Kh4lidMD/AlAdhan/wiki/Getting-Started)
