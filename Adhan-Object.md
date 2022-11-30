@@ -1,8 +1,7 @@
 Let's get some `Adhan` objects:
 
 ```python
-from aladhan import Aladhan
-from aladhan.location_types import City
+from aladhan import Aladhan, City
 
 location = City("Doha", "QA") # QA: Qatar in alpha-2 code
 client = Aladhan(location)
@@ -41,13 +40,13 @@ Example:
 some_adhan = calendar[2]
 
 print(some_adhan.readable_timing())
-# 2021/07/03 05:00 (PM)
+# 2021/07/03 05:00
 
 print(some_adhan.readable_timing(show_time=False))
 # 2021/07/03
 
 print(some_adhan.readable_timing(show_date=False))
-# 05:00 (PM)
+# 05:00
 
 print(some_adhan.readable_timing(_24h=True))
 # 2021/07/03 05:00
@@ -153,7 +152,3 @@ Returns:
 Raises:
 
 - None
-
-<br>
-
-[Previous: Get Prayer Times](https://github.com/Kh4lidMD/AlAdhan/wiki/Get-Prayer-Times)
