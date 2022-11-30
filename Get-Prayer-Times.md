@@ -21,8 +21,7 @@ Raises:
 Example:
 
 ```python
-from aladhan import Aladhan
-from aladhan.location_types import City
+from aladhan import Aladhan, City
 
 location = City("Doha", "QA") # QA: Qatar in alpha-2 code
 client = Aladhan(location)
@@ -56,4 +55,4 @@ To read more about the `Adhan` object, see the next section.
 
 <br>
 
-[Previous: Initialization](https://github.com/Kh4lidMD/AlAdhan/wiki/Initializing-Client) | [Next: Adhan Object](https://github.com/Kh4lidMD/AlAdhan/wiki/Adhan-Object)
+[Previous: Initialization](/wiki/4-INIT-CLIENT.md) | [Next: Adhan Object](/wiki/6-ADHAN-OBJECT.md)
