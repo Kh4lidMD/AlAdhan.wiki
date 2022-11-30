@@ -1,4 +1,4 @@
-After [defining a location](https://github.com/Kh4lidMD/AlAdhan/wiki/Location-Types), now we have to init the client.
+After [defining a location](/wiki/3-LOCATION-TYPES.md), now we have to init the client.
 
 <br>
 
@@ -19,8 +19,7 @@ Raises:
 Example:
 
 ```python
-from aladhan import Aladhan
-from aladhan.location_types import City
+from aladhan import Aladhan, City
 
 location = City("Doha", "QA") # QA: Qatar in alpha-2 code
 client = Aladhan(location)
@@ -34,4 +33,4 @@ _If none is passed, a `ValueError` will be raised._
 
 <br>
 
-[Previous: Location Types](https://github.com/Kh4lidMD/AlAdhan/wiki/Location-Types) | [Next: Getting prayer times](https://github.com/Kh4lidMD/AlAdhan/wiki/Get-Prayer-Times)
+[Previous: Location Types](/wiki/3-LOCATION-TYPES.md) | [Next: Getting prayer times](/wiki/5-GET-TIMINGS.md)
