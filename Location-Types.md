@@ -1,4 +1,4 @@
-In order to define a location, you have to import a location object from `aladhan.location_types`. There is 3 types of locaton objects:
+In order to define a location, you have to import a location object. There is 3 types of locaton objects:
 
 <br>
 
@@ -14,7 +14,7 @@ Arguments:
 Example:
 
 ```python
-from aladhan.location_types import Coordinates
+from aladhan import Coordinates
 
 location = Coordinates(latitude=51.507351, longitude=-0.127758)
 ```
@@ -34,7 +34,7 @@ Arguments:
 Example:
 
 ```python
-from aladhan.location_types import City
+from aladhan import City
 
 location = City("London", "GB")
 # or
@@ -56,11 +56,11 @@ Arguments:
 Example:
 
 ```python
-from aladhan.location_types import Address
+from aladhan import Address
 
 location = Address("1420 Austin Bluffs Parkway, Colorado Springs, CO")
 ```
 
 <br>
 
-[Previous: Getting Started](https://github.com/Kh4lidMD/AlAdhan/wiki/Getting-Started) | [Next: Initializing Client](https://github.com/Kh4lidMD/AlAdhan/wiki/Initializing-Client)
+[Previous: Getting Started](/wiki/2-GETTING-STARTED.md) | [Next: Initializing Client](/wiki/4-INIT-CLIENT.md)
