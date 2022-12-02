@@ -6,7 +6,7 @@ from aladhan import Aladhan, City
 location = City("Doha", "QA") # QA: Qatar in alpha-2 code
 client = Aladhan(location)
 
-calendar = client.get_prayer_times()
+calendar = client.get_today_times()
 ```
 
 And the `calendar` variable will have a list of `Adhan` objects for the entire month, here is a full list of all the attributes of the `Adhan` object:
@@ -40,19 +40,19 @@ Example:
 some_adhan = calendar[2]
 
 print(some_adhan.readable_timing())
-# 2021/07/03 05:00
+# 2021/07/03 11:00 AM
 
 print(some_adhan.readable_timing(show_time=False))
 # 2021/07/03
 
 print(some_adhan.readable_timing(show_date=False))
-# 05:00
+# 11:00 AM
 
 print(some_adhan.readable_timing(_24h=True))
-# 2021/07/03 05:00
+# 2021/07/03 11:00
 
 print(some_adhan.readable_timing(arabic=True))
-# ٢٠٢٢/١١/٠١ ٠٥:٠٠ (ص)
+# ٢٠٢١/٠٧/٠٣ ١١:٠٠ (ص)
 ```
 
 <br>
@@ -61,7 +61,20 @@ print(some_adhan.readable_timing(arabic=True))
 
 Wait until the salah time has passed.
 
-_No arguments, raises, or returns._
+Arguments:
+
+- `callback: Callable=None` a function to call when the salah time has passed.
+- `threaded_wait: bool=False` to wait in a separate thread or not, this is useful if you want to do other things while waiting and having a callback function.
+- `**kwargs` any arguments to pass to the callback function.
+
+Returns:
+
+- `None`
+
+Raises:
+
+- None
+
 
 <br>
 
