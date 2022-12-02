@@ -1,57 +1,65 @@
-We have the `get_prayer_times` method in the `aladhan.Aladhan` class, which is used to get the prayer times for a whole month.
+We can get today's prayer times, all current month prayer times, or annual prayer times using `get_calendar_times`, `get_today_times`, or `get_annual_times` methods.
+
+All of them return a list of `Adhan` objects with some useful methods.
+
+Let's initialize the client first:
+
+```py
+from aladhan import Aladhan, City
+
+location = City("Doha", "QA"): # QA: Qatar in alpha-2 country code
+aladhan = Aladhan(location) # returns `Aladhan` object
+```
+
+_Note: All the methods will raise `ValueError` if no location is provided either in the initialization or in the method call._
 
 <br>
 
-## `Aladhan.get_prayer_times`
+## `Aladhan.get_today_times`
 
 Arguments:
 
 - `location: City | Address | Coordinates (optional)` - The location to get the prayer times for.
-- `month: int (optional)` - The month to get the prayer times for (current month by default).
-- `year: int (optional)` - The year to get the prayer times for (current year by default).
 
-Returns:
+<br>
 
-- `list[Adhan]` - A list of `Adhan` objects for the entire month.
+## `Aladhan.get_calendar_times`
 
-Raises:
+Arguments:
 
-- `ValueError` - This could be because of that no location is provided during the initialization and no location is passed in the request, or the location is not valid.
+- `location: City | Address | Coordinates (optional)` - The location to get the prayer times for.
+- `year: int (optional)` - The year to get the prayer times for.
+- `month: int (optional)` - The month to get the prayer times for.
+
+<br>
+
+## `Aladhan.get_annual_times`
+
+Arguments:
+
+- `location: City | Address | Coordinates (optional)` - The location to get the prayer times for.
+- `year: int (optional)` - The year to get the prayer times for.
+
+<br>
 
 Example:
 
-```python
-from aladhan import Aladhan, City
-
-location = City("Doha", "QA") # QA: Qatar in alpha-2 code
-client = Aladhan(location)
-
-calendar = client.get_prayer_times()
-
-for adhan in calendar:
+```py
+for adhan in aladhan.get_today_times():
     print(adhan)
 ```
 
 Example of output:
 
 ```text
-Fajr at 2022/11/01 04:24 (AM)
-Dhuhr at 2022/11/01 11:17 (AM)
-Asr at 2022/11/01 02:31 (PM)
-Maghrib at 2022/11/01 04:53 (PM)
-Isha at 2022/11/01 06:23 (PM)
-Fajr at 2022/11/02 04:24 (AM)
-
-...
+Fajr at 2023/01/01 05:00 (AM)
+Dhuhr at 2023/01/01 12:00 (PM)
+Asr at 2023/01/01 03:00 (PM)
+Maghrib at 2023/01/01 05:00 (PM)
+Isha at 2023/01/01 06:00 (PM)
 ```
 
-Note that the output is for the entire month, for getting the prayer times for **today** only, set the `today_only` parameter to `True` in the `Aladhan` class.
-
-```py
-calendar = client.get_prayer_times(today_only=True)
-```
-
-To read more about the `Adhan` object, see the next section.
+_The output is depended on the magic function `__str__` while `Adhan` object has a lot of useful methods_, to read more about the `Adhan` object, see the next section.
 
 <br>
 
