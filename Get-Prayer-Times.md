@@ -63,4 +63,4 @@ _The output is depended on the magic function `__str__` while `Adhan` object has
 
 <br>
 
-[Previous: Initialization](/wiki/4-INIT-CLIENT.md) | [Next: Adhan Object](/wiki/6-ADHAN-OBJECT.md)
+[Previous: Initialization](https://github.com/Kh4lidMD/AlAdhan/wiki/Initializing-Client) | [Next: Adhan Object](https://github.com/Kh4lidMD/AlAdhan/wiki/Adhan-Object)
