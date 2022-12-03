@@ -165,3 +165,7 @@ Returns:
 Raises:
 
 - None
+
+<br>
+
+[Previous Adhan Object](https://github.com/Kh4lidMD/AlAdhan/wiki/Adhan-Object) | [Next: Exception Handling](https://github.com/Kh4lidMD/AlAdhan/wiki/Exception-Handling/)
