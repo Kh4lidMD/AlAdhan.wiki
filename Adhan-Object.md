@@ -64,7 +64,7 @@ Wait until the salah time has passed.
 Arguments:
 
 - `callback: Callable=None` a function to call when the salah time has passed.
-- `threaded_wait: bool=False` to wait in a separate thread or not, this is useful if you want to do other things while waiting and having a callback function.
+- `threaded_wait: bool=True` to wait in a separate thread or not, this is useful if you want to do other things while waiting and having a callback function.
 - `**kwargs` any arguments to pass to the callback function.
 
 Returns:
